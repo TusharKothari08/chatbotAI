@@ -7,7 +7,11 @@ const app=express();
 app.use(express.json());
 
 import userRoutes from "./routes/userRoutes.js";
+import chatRoutes from "./routes/chatRoutes.js";
+
+
 app.use("/api/user",userRoutes);
+app.use("/api/chat",chatRoutes);
 app.listen(process.env.PORT,()=>{
     console.log(`server is working on ${process.env.PORT}`);
     connectDB();

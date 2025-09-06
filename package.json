@@ -1,5 +1,33 @@
 {
   "dependencies": {
-    "node": "^20.19.5"
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "node": "^20.19.5",
+    "nodemailer": "^7.0.6"
+  },
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TusharKothari08/chatbotAI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TusharKothari08/chatbotAI/issues"
+  },
+  "homepage": "https://github.com/TusharKothari08/chatbotAI#readme",
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
   }
 }
