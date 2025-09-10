@@ -10,5 +10,7 @@ router.get("/all",isAuth,getAllChats);
 router.post("/:id",isAuth,addConversation);
 router.get("/:id",isAuth,getConversation);
 router.delete("/:id",isAuth,deleteChat);
-
+router.get("/null",(req,res)=>{
+    res.send("hello there")
+})
 export default router;
